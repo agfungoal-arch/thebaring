@@ -1,5 +1,4 @@
 (() => {
-  document.querySelectorAll('.stars li').forEach((li, i) => li.style.setProperty('--i', i % 8 + (i / 8 | 0) * 2));
   const tick = () => document.querySelectorAll('time[data-tz]').forEach(t => {
     t.textContent = new Intl.DateTimeFormat('en-US', { timeZone: t.dataset.tz, hour: 'numeric', minute: '2-digit' }).format(new Date());
   });

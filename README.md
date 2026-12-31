@@ -7,8 +7,8 @@ Plain HTML, CSS and JavaScript with no build step. GitHub Pages serves the `main
 - `index.html`: all page copy
 - `assets/site.css`, `assets/site.js`: styling, local times and enquiry form
 
-The first design (compass map) is kept on the `design-1-compass` branch.
+Earlier designs are kept on the `design-1-compass` and `design-2-stars` branches.
 
 Preview locally: `python3 -m http.server`, then open http://localhost:8000
 
-Fonts: Reem Kufi and Hind (SIL Open Font License).
+Fonts: Spectral and Public Sans (SIL Open Font License).
