@@ -5,9 +5,10 @@ Website for The B.A.R.I.N.G. (Business Advisory for Regional Infrastructure & Ne
 Plain HTML, CSS and JavaScript with no build step. GitHub Pages serves the `main` branch, so every push goes live in about a minute.
 
 - `index.html`: all page copy
-- `assets/site.css`, `assets/site.js`: styling, compass and enquiry form
-- `tools/build-map.mjs`: regenerates the compass map if the list of markets changes
+- `assets/site.css`, `assets/site.js`: styling, local times and enquiry form
+
+The first design (compass map) is kept on the `design-1-compass` branch.
 
 Preview locally: `python3 -m http.server`, then open http://localhost:8000
 
-Fonts: Marcellus and Hanken Grotesk (SIL Open Font License). Map data: Natural Earth (public domain).
+Fonts: Reem Kufi and Hind (SIL Open Font License).
